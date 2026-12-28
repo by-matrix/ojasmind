@@ -10,8 +10,8 @@ h1 { font-size:clamp(3rem,4.5vw,5.4rem); }
 h2 { font-size:clamp(2.8rem,4.4vw,5.5rem); }
 h3 { font-size:clamp(1.45rem,1.7vw,2rem); }
 em { font-weight:400; }
-.wrap { width:min(1320px, 88%); margin-inline:auto; }
-.section { padding:clamp(56px,6vw,96px) 0; scroll-margin-top:95px; }
+.wrap { width:min(1680px, calc(100% - clamp(32px, 6vw, 96px))); margin-inline:auto; }
+.section { padding:clamp(48px,4.5vw,72px) 0; scroll-margin-top:95px; }
 .eyebrow { font-size:.68rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; margin-bottom:1.7rem; }
 .skip { position:absolute; left:-9999px; top:1rem; z-index:200; background:var(--brown); color:white; padding:.6rem 1rem; }
 .skip:focus { left:1rem; }
