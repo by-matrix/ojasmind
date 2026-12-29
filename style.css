@@ -239,3 +239,21 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .story-list { display:grid; gap:2rem; } .testimonial { margin:0; } .testimonial + .testimonial { border-top:1px solid var(--line); padding-top:2rem; } .testimonial blockquote { margin:0; font-family:Lora, serif; font-size:clamp(1.1rem, 1.4vw, 1.35rem); line-height:1.55; } .testimonial figcaption { margin-top:1.5rem; font-size:.85rem; font-weight:600; } .testimonial small { margin-top:.3rem; font-weight:400; }
 .whatsapp-link .contact-value { display:inline-flex; width:fit-content; margin-top:.45rem; padding:.8rem 1.15rem; background:var(--brown); color:var(--light); } .whatsapp-link .contact-value svg { stroke:var(--light); } .whatsapp-link:hover .contact-value, .whatsapp-link:focus-visible .contact-value { filter:brightness(.85); }
 #stories { grid-template-columns:1fr; gap:2rem; } .featured-story h3 { margin:0 0 .25rem; } .story-box .story-role { text-transform:none; letter-spacing:normal; font-size:.9rem; color:var(--muted); margin:0 0 2rem; } .story-quotes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; } .story-box .quote-label { text-transform:none; letter-spacing:normal; font-size:.9rem; font-weight:600; } .story-quotes .testimonial + .testimonial { border-top:0; padding-top:0; } @media (max-width:700px) { .story-quotes { grid-template-columns:1fr; } .story-quotes .testimonial + .testimonial { border-top:1px solid var(--line); padding-top:2rem; } }
+
+/* Yoga experience and training */
+.well-note { max-width: 46ch; margin: 1rem 0 0; line-height: 1.7; }
+.well-training { margin: 1.4rem 0 1.5rem; font-size: .85rem; line-height: 1.65; }
+.well-training p { font-weight: 600; margin: 0 0 .35rem; }
+.well-training ul { margin: 0; padding-left: 1.2rem; }
+.well-training li + li { margin-top: .25rem; }
+
+/* Yoga session feedback */
+.feedback { border-top: 1px solid var(--line); padding-top: 2rem; }
+.feedback h4 { margin: 0 0 1rem; font-size: 1rem; }
+.feedback-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.feedback-card { border: 1px solid var(--line); padding: 1.25rem; }
+.feedback-card h5 { margin: 0 0 .5rem; font-size: .9rem; }
+.feedback-stars { display: block; width: 6.5rem; height: auto; fill: #5B361F; }
+.feedback-tags { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.feedback-tags li { border: 1px solid var(--line); border-radius: 999px; padding: .35rem .65rem; font-size: .75rem; line-height: 1.4; }
+@media (max-width: 700px) { .feedback-grid { grid-template-columns: 1fr; } }
