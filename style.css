@@ -235,3 +235,4 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .founder { display: block; }
 .founder .intro-body { max-width: 800px; margin-inline: auto; }
 @media (max-width: 700px) { .numbers-strip .wrap { grid-template-columns: 1fr; } .numbers-grid { grid-template-columns: 1fr; gap: 1.5rem; } .numbers-strip h2 { max-width: none; } }
+.story-lead { margin-top: 1.5rem; }
