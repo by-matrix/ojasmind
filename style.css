@@ -161,7 +161,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 /* Illustrative Pexels photographs; review assets and licenses before publication. */
 .service-card { min-height:0; padding:0 0 2rem; overflow:hidden; }
 .service-card::before { content:""; display:block; width:100%; aspect-ratio:3 / 2; background-position:center; background-size:105% auto; background-repeat:no-repeat; }
-.service-card:nth-child(1)::before { background-image:url("pexels-a-darmel-7710206.jpg"); }
+.service-card:nth-child(1)::before { background-image:url("service-brand-strategy.jpeg"); }
 .service-card:nth-child(2)::before { background-image:url("pexels-pixabay-273230.jpg"); }
 .service-card:nth-child(3)::before { background-image:url("events-networking.jpg"); } .service-card:nth-child(4)::before { background-image:url("pexels-pavel-danilyuk-7120841.jpg"); }
 .service-card .number { margin:1.5rem 2rem 0; }
@@ -169,7 +169,6 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .service-card p { margin:0 2rem; }
 .service-card .card-arrow { margin:auto 2rem 0; padding-top:1.5rem; }
 @media (prefers-reduced-motion: no-preference) { .service-card::before { transition:background-size .6s ease, filter .6s ease; } .service-card:hover::before, .service-card:focus-visible::before { background-size:112% auto; filter:saturate(1.08); } }
-/* Strategy image: Alena Darmel, https://www.pexels.com/photo/a-group-of-people-sitting-on-floor-writing-their-ideas-on-a-sheet-of-paper-7710206/ */
 /* Digital image: Pixabay, https://www.pexels.com/photo/pencil-near-white-printer-paper-273230/ */
 /* Creator image: Pavel Danilyuk, https://www.pexels.com/photo/a-woman-recording-with-camera-while-playing-the-guitar-7120841/ */
 /* Event image: Pavel Danilyuk, Pexels: https://www.pexels.com/photo/people-wearing-long-sleeves-standing-in-a-conference-room-8761650/ (illustrative stock, not an Ojasmind event). */
@@ -265,3 +264,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 /* Yoga portrait: preserve the full supplied image */
 .well-card { padding: clamp(6rem, 15%, 9rem) 2rem 2rem; align-items: center; justify-content: center; gap: 1rem; }
 .well-photo { display: block; width: min(75%, 500px); height: auto; }
+/* Supplied section photos */
+.training-photo { margin: 1rem 0 0; max-width: 260px; }
+.training-photo img { display: block; width: 100%; height: auto; }
+.training-photo figcaption { margin-top: .5rem; font-size: .75rem; line-height: 1.45; color: var(--muted); }
