@@ -222,3 +222,16 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .faq-grid > div:first-child > h2, .contact-inner > div:first-child > h2 { margin-bottom:1.5rem; }
 .contact-value { display:flex; align-items:center; gap:.5rem; min-width:0; overflow-wrap:anywhere; }
 .contact-value b { flex:none; }
+.founder .intro-body h2 { margin-bottom:1.5rem; }
+.founder .intro-body .button { margin-top:2rem; }
+/* Numbers strip and interim text-only founder layout. */
+.numbers-strip { background: var(--brown); color: var(--light); padding: clamp(48px, 4.5vw, 72px) 0; }
+.numbers-strip .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.numbers-strip h2 { font-size: clamp(2rem, 3vw, 3.5rem); max-width: 12ch; }
+.numbers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.number-item { display: flex; flex-direction: column; gap: .65rem; border-left: 1px solid rgba(244, 240, 228, .4); padding-left: 1.25rem; }
+.number-item strong { font-family: Lora, Georgia, serif; font-size: clamp(2.8rem, 4vw, 4.5rem); line-height: 1; }
+.number-item span { font-size: .9rem; line-height: 1.5; }
+.founder { display: block; }
+.founder .intro-body { max-width: 800px; margin-inline: auto; }
+@media (max-width: 700px) { .numbers-strip .wrap { grid-template-columns: 1fr; } .numbers-grid { grid-template-columns: 1fr; gap: 1.5rem; } .numbers-strip h2 { max-width: none; } }
