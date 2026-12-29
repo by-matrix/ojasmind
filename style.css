@@ -262,3 +262,6 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .founder-photo { display: block; width: 100%; max-width: 420px; height: auto; }
 .founder .intro-body { max-width: none; margin-inline: 0; }
 @media (max-width: 700px) { .founder { grid-template-columns: 1fr; } .founder-photo { margin-inline: auto; } }
+/* Yoga portrait: preserve the full supplied image */
+.well-card { padding: clamp(6rem, 15%, 9rem) 2rem 2rem; align-items: center; justify-content: center; gap: 1rem; }
+.well-photo { display: block; width: min(75%, 500px); height: auto; }
