@@ -257,3 +257,8 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .feedback-tags { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem; }
 .feedback-tags li { border: 1px solid var(--line); border-radius: 999px; padding: .35rem .65rem; font-size: .75rem; line-height: 1.4; }
 @media (max-width: 700px) { .feedback-grid { grid-template-columns: 1fr; } }
+/* Founder portrait */
+.founder { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.founder-photo { display: block; width: 100%; max-width: 420px; height: auto; }
+.founder .intro-body { max-width: none; margin-inline: 0; }
+@media (max-width: 700px) { .founder { grid-template-columns: 1fr; } .founder-photo { margin-inline: auto; } }
