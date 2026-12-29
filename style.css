@@ -236,3 +236,5 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .founder .intro-body { max-width: 800px; margin-inline: auto; }
 @media (max-width: 700px) { .numbers-strip .wrap { grid-template-columns: 1fr; } .numbers-grid { grid-template-columns: 1fr; gap: 1.5rem; } .numbers-strip h2 { max-width: none; } }
 .story-lead { margin-top: 1.5rem; }
+.story-list { display:grid; gap:2rem; } .testimonial { margin:0; } .testimonial + .testimonial { border-top:1px solid var(--line); padding-top:2rem; } .testimonial blockquote { margin:0; font-family:Lora, serif; font-size:clamp(1.1rem, 1.4vw, 1.35rem); line-height:1.55; } .testimonial figcaption { margin-top:1.5rem; font-size:.85rem; font-weight:600; } .testimonial small { margin-top:.3rem; font-weight:400; }
+.whatsapp-link .contact-value { display:inline-flex; width:fit-content; margin-top:.45rem; padding:.8rem 1.15rem; background:var(--brown); color:var(--light); } .whatsapp-link .contact-value svg { stroke:var(--light); } .whatsapp-link:hover .contact-value, .whatsapp-link:focus-visible .contact-value { filter:brightness(.85); }
