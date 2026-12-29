@@ -162,8 +162,8 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .service-card { min-height:0; padding:0 0 2rem; overflow:hidden; }
 .service-card::before { content:""; display:block; width:100%; aspect-ratio:3 / 2; background-position:center; background-size:105% auto; background-repeat:no-repeat; }
 .service-card:nth-child(1)::before { background-image:url("service-brand-strategy.jpeg"); }
-.service-card:nth-child(2)::before { background-image:url("pexels-pixabay-273230.jpg"); }
-.service-card:nth-child(3)::before { background-image:url("events-networking.jpg"); } .service-card:nth-child(4)::before { background-image:url("pexels-pavel-danilyuk-7120841.jpg"); }
+.service-card:nth-child(2)::before { background-image:url("card-storyboard.webp"); }
+.service-card:nth-child(3)::before { background-image:url("card-ad-film.webp"); } .service-card:nth-child(4)::before { background-image:url("card-studio-setup.webp"); }
 .service-card .number { margin:1.5rem 2rem 0; }
 .service-card h3 { margin:1.2rem 2rem 1rem; }
 .service-card p { margin:0 2rem; }
@@ -268,3 +268,14 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .training-photo { margin: 1rem 0 0; max-width: 260px; }
 .training-photo img { display: block; width: 100%; height: auto; }
 .training-photo figcaption { margin-top: .5rem; font-size: .75rem; line-height: 1.45; color: var(--muted); }
+/* Fill the arch while keeping the supplied portrait intact. */
+.well-card { display: block; min-height: 0; padding: 0; }
+.well-card:before { content: none; }
+.well-photo { width: 100%; max-width: none; height: auto; }
+.well-card > span { position: absolute; bottom: 1rem; left: 1rem; color: #f5f1e7; background: rgba(41,24,17,.75); padding: .5rem .75rem; }
+.button.primary svg { stroke: var(--cream); }
+@media (min-width: 1001px) { .join > div:first-child { margin-bottom: 2rem; } }
+.creator-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: 1.5rem; }
+.creator-links > a:last-child { color: var(--brown); font-size: .85rem; }
+@media (min-width: 1001px) { .join > div:nth-child(2) > .creator-links { grid-area: link; justify-self: start; } }
+@media (max-width:700px) { #services { scroll-margin-top:70px; } }
