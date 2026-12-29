@@ -57,7 +57,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .services { background:rgba(255,255,255,.2); }
 .section-head { display:flex; align-items:end; justify-content:space-between; gap:3rem; margin-bottom:3.5rem; }
 .section-head > p { max-width:380px; color:var(--muted); }
-.service-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.service-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; }
 .service-card { min-height:340px; padding:2rem; background:var(--cream); border:1px solid var(--line); display:flex; flex-direction:column; transition:transform .35s,box-shadow .35s,background .35s; }
 .service-card:hover { transform:translateY(-8px); box-shadow:0 16px 35px rgba(91,54,31,.1); background:var(--light); }
 .service-card .number { font-size:.7rem; letter-spacing:.16em; color:var(--slate); margin-bottom:auto; }
@@ -144,7 +144,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 @media (max-width:900px) { .menu-icon { position:relative; width:16px; height:14px; } .menu-icon::before, .menu-icon::after { content:''; position:absolute; left:0; width:16px; height:1px; background:currentColor; transition:transform .25s, top .25s; } .menu-icon::before { top:4px; } .menu-icon::after { top:10px; } }
 @media (max-width:900px) { .mobile-menu[open] summary { background:var(--brown); color:var(--light); } .mobile-menu[open] .menu-icon::before { top:7px; transform:rotate(45deg); } .mobile-menu[open] .menu-icon::after { top:7px; transform:rotate(-45deg); } }
 @media (max-width:900px) { .nav .mobile-menu nav { position:absolute; right:0; top:calc(100% + 10px); order:initial; display:flex; flex-direction:column; align-items:stretch; gap:0; width:min(260px, calc(100vw - 2rem)); max-height:calc(100vh - 90px); overflow-y:auto; padding:.5rem 1rem; background:var(--light); border:1px solid var(--line); box-shadow:0 18px 40px rgba(91,54,31,.18); } }
-@media (max-width:900px) { .nav .mobile-menu nav a { display:flex; align-items:center; justify-content:space-between; min-height:48px; padding:.65rem .2rem; border-bottom:1px solid var(--line); font-size:.9rem; } .nav .mobile-menu nav a:last-child { border-bottom:0; } .nav .mobile-menu nav a::after { content:'↗'; font-size:.8rem; } }
+@media (max-width:900px) { .nav .mobile-menu nav a { display:flex; align-items:center; justify-content:space-between; min-height:48px; padding:.65rem .2rem; border-bottom:1px solid var(--line); font-size:.9rem; } .nav .mobile-menu nav a:last-child { border-bottom:0; } .nav .mobile-menu nav a::after { content:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%235B361F'%20stroke-width='1.8'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M5%2019L19%205M7%205h12v12'/%3E%3C/svg%3E"); font-size:.8rem; } }
 /* Expressive arrival and ambient motion, without altering the logo */
 @keyframes oj-arrive { from { opacity:0; transform:perspective(800px) translate3d(0,32px,-80px) rotateX(-9deg); } to { opacity:1; transform:none; } }
 @keyframes oj-highlight { from { background-size:0% .22em; } to { background-size:100% .22em; } }
@@ -163,7 +163,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .service-card::before { content:""; display:block; width:100%; aspect-ratio:3 / 2; background-position:center; background-size:105% auto; background-repeat:no-repeat; }
 .service-card:nth-child(1)::before { background-image:url("pexels-a-darmel-7710206.jpg"); }
 .service-card:nth-child(2)::before { background-image:url("pexels-pixabay-273230.jpg"); }
-.service-card:nth-child(3)::before { background-image:url("pexels-pavel-danilyuk-7120841.jpg"); }
+.service-card:nth-child(3)::before { background-image:url("events-networking.jpg"); } .service-card:nth-child(4)::before { background-image:url("pexels-pavel-danilyuk-7120841.jpg"); }
 .service-card .number { margin:1.5rem 2rem 0; }
 .service-card h3 { margin:1.2rem 2rem 1rem; }
 .service-card p { margin:0 2rem; }
@@ -172,7 +172,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 /* Strategy image: Alena Darmel, https://www.pexels.com/photo/a-group-of-people-sitting-on-floor-writing-their-ideas-on-a-sheet-of-paper-7710206/ */
 /* Digital image: Pixabay, https://www.pexels.com/photo/pencil-near-white-printer-paper-273230/ */
 /* Creator image: Pavel Danilyuk, https://www.pexels.com/photo/a-woman-recording-with-camera-while-playing-the-guitar-7120841/ */
-/* Event image: Pavel Danilyuk, Pexels: https://www.pexels.com/photo/people-wearing-long-sleeves-standing-in-a-conference-room-8761650/ (illustrative stock, not an OjasMind event). */
+/* Event image: Pavel Danilyuk, Pexels: https://www.pexels.com/photo/people-wearing-long-sleeves-standing-in-a-conference-room-8761650/ (illustrative stock, not an Ojasmind event). */
 /* A gentle breathing shadow for the wellbeing card. */
 @keyframes oj-breathe { 0%, 100% { box-shadow: 10px 14px 0 rgba(91,54,31,.12); } 50% { box-shadow: 16px 22px 0 rgba(91,54,31,.19); } }
 @media (prefers-reduced-motion: no-preference) { .well-card { animation: oj-breathe 7s ease-in-out infinite; } }
@@ -192,7 +192,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .faq-grid summary:focus-visible { outline: 2px solid var(--slate); outline-offset: 3px; }
 @media (hover: hover) { .faq-grid summary:hover { color: var(--slate); } }
 /* Creator email introduction */ .creator-form { display: grid; gap: .85rem; margin-top: 1.5rem; } .creator-form p { margin: 0; } .creator-form label { display: grid; gap: .35rem; font-size: .9rem; font-weight: 600; } .creator-form input, .creator-form textarea { box-sizing: border-box; width: 100%; min-width: 0; padding: .8rem; border: 1px solid rgba(91,54,31,.5); border-radius: .35rem; background: rgba(255,255,255,.4); color: #5B361F; font: inherit; font-size: 1rem; } .creator-form textarea { resize: vertical; } .creator-form button { justify-self: start; border: 0; border-radius: 2rem; padding: .85rem 1.3rem; background: #5B361F; color: #fff; font: inherit; cursor: pointer; } .creator-form :is(input, textarea, button):focus-visible { outline: 3px solid #5B361F; outline-offset: 3px; } .creator-form small { display: block; line-height: 1.5; }
-/* Editorial hero: an illustrative stock image, not the OjasMind office. */
+/* Editorial hero: an illustrative stock image, not the Ojasmind office. */
 .hero-art { min-height: 500px; border-radius: 0; padding: 0; display: block; background: url("studio-background.jpg") center / cover no-repeat; box-shadow: none; transform: none; }
 .hero-art::before { content: none; }
 .hero-art:after { content: none; }
@@ -218,3 +218,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 @media (max-width: 700px) { .well-card { min-height: 430px; } }
 /* Balance the creator introduction and center the directory beneath it. */
 @media (min-width: 1001px) { .join { grid-template-areas: "headline visual" "copy visual" "link visual" "form form"; column-gap: 10%; row-gap: 0; } .join > div:nth-child(2) { display: contents; } .join > div:first-child { grid-area: headline; } .join .creator-visual { grid-area: visual; margin-bottom: 0; } .join > div:nth-child(2) > p { grid-area: copy; } .join > div:nth-child(2) > a { grid-area: link; justify-self: start; } .join .tally-embed { grid-area: form; width: min(100%, 900px); justify-self: center; margin-top: 4rem; } }
+/* Keep section introductions and contact values comfortably spaced. */
+.faq-grid > div:first-child > h2, .contact-inner > div:first-child > h2 { margin-bottom:1.5rem; }
+.contact-value { display:flex; align-items:center; gap:.5rem; min-width:0; overflow-wrap:anywhere; }
+.contact-value b { flex:none; }
