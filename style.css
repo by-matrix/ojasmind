@@ -279,3 +279,5 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .creator-links > a:last-child { color: var(--brown); font-size: .85rem; }
 @media (min-width: 1001px) { .join > div:nth-child(2) > .creator-links { grid-area: link; justify-self: start; } }
 @media (max-width:700px) { #services { scroll-margin-top:70px; } }
+/* Show the whole storyboard, including its left edge. */
+.service-card:nth-child(2)::before, .service-card:nth-child(2):hover::before, .service-card:nth-child(2):focus::before { background-size: contain; }
