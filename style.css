@@ -356,3 +356,4 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .subpage-wellness .training-photo { max-width: 420px; }
 @media (max-width: 700px) { .subpage .practice-grid { grid-template-columns: 1fr; } }
 .subpage .value-card, .subpage .practice-card { background: var(--light); border: 1px solid var(--line); }
+@media (max-width: 700px) { .footer-meta { max-width: 100%; min-width: 0; } .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; } }
