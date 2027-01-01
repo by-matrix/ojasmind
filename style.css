@@ -300,3 +300,32 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 /* Home audience cards */ .home-paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } .home-path { display: flex; flex-direction: column; gap: 1rem; min-height: 230px; padding: 2rem; border: 1px solid #9d8b79; color: inherit; text-decoration: none; background: rgba(255,255,255,.12); } .home-path h3 { margin: 0; } .home-path p { margin: 0; } .home-path span { margin-top: auto; font-weight: 600; } .home-path:hover, .home-path:focus-visible { background: #b6d4d8; outline: 2px solid #5B361F; outline-offset: 2px; } @media (max-width: 700px) { .home-paths { grid-template-columns: 1fr; } .home-path { min-height: 0; } }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; padding-bottom: 1.5rem; } .footer-nav a { color: inherit; text-decoration: none; } .footer-nav a:hover, .footer-nav a:focus-visible { text-decoration: underline; }
 /* Wrap the six-page footer links on narrow screens. */ .footer > .wrap > nav { display: block; max-width: 100%; white-space: normal; line-height: 2; }
+/* Inner-page layout */
+.subpage > .section.wrap { padding-block: clamp(2.75rem, 5vw, 4.75rem); border-bottom: 1px solid var(--line); }
+.subpage > .section.wrap:first-child { margin-top: clamp(1rem, 3vw, 2.5rem); padding: clamp(1.5rem, 4vw, 4rem); background: var(--light); border: 1px solid var(--line); }
+.subpage > .section.wrap:first-child h1 { max-width: 17ch; font-size: clamp(2.35rem, 5vw, 4.75rem); line-height: 1.08; }
+.subpage > .section.wrap:first-child h1 + p { max-width: 60ch; margin-top: 1.25rem; font-size: clamp(1rem, 1.3vw, 1.15rem); }
+.subpage > .section.wrap > h2, .subpage .intro h2 { max-width: 22ch; font-size: clamp(2rem, 3.3vw, 3.5rem); margin-bottom: 1.25rem; }
+.subpage > .section.wrap > p, .subpage > .section.wrap > ul, .subpage > .section.wrap > ol, .subpage .intro p:not(.eyebrow) { max-width: 68ch; }
+.subpage > .section.wrap > p + p, .subpage .intro p + p { margin-top: 1rem; }
+.subpage > .section.wrap > h3 { margin-top: 2rem; font-size: clamp(1.35rem, 2vw, 1.75rem); }
+.subpage > .section.wrap > h3 + p { margin-top: .55rem; }
+.subpage > .section.wrap > ul, .subpage > .section.wrap > ol { padding-left: 1.3rem; }
+.subpage > .section.wrap li + li { margin-top: .55rem; }
+.subpage > .section.wrap > p a:not(.button) { text-decoration: underline; text-underline-offset: .2em; }
+.subpage .founder-photo { width: 100%; max-width: 440px; height: auto; }
+.subpage .actions { margin-top: 1.5rem; }
+@media (max-width: 700px) {
+    .subpage > .section.wrap { padding-block: 2.5rem; }
+    .subpage > .section.wrap:first-child { margin-top: 1rem; padding: 1.5rem 1.25rem; }
+    .subpage > .section.wrap:first-child h1 { font-size: clamp(2.25rem, 9vw, 3rem); overflow-wrap: anywhere; }
+    .subpage > .section.wrap > h2, .subpage .intro h2 { font-size: clamp(1.9rem, 7vw, 2.5rem); }
+    .subpage .founder-photo { max-width: 100%; }
+}
+.subpage:not(.subpage--business) > .section.wrap:first-child h1 { max-width: 24ch; }
+.subpage--business > .section.wrap:first-child::after { content: ""; display: block; margin-top: 2rem; aspect-ratio: 5 / 3; background: url("brand-strategy-pexels-8938939.jpg") center / cover; }
+@media (min-width: 900px) { .subpage--business > .section.wrap:first-child { position: relative; padding-right: 45%; } .subpage--business > .section.wrap:first-child::after { position: absolute; margin: 0; top: 3rem; right: 3rem; bottom: 3rem; width: 35%; } }
+.subpage > .section.wrap:first-child > h2 { margin-top: 2rem; }
+.contact-form .consent a { text-decoration: underline; text-underline-offset: .2em; }
+.contact-form .consent input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--brown); vertical-align: middle; }
+@media (min-width: 900px) { .subpage--business > .section.wrap:first-child::after { aspect-ratio: auto; } }
