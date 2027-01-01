@@ -283,3 +283,7 @@ nav a:hover,.text-link:hover { color:var(--slate); }
 .service-card:nth-child(2)::before, .service-card:nth-child(2):hover::before, .service-card:nth-child(2):focus::before { background-size: contain; }
 @media (max-width: 600px) { .hero-copy .actions { flex-wrap: nowrap; gap: .5rem; } .hero-copy .actions .button { flex: 1 1 0; min-width: 0; padding: 1rem .5rem; justify-content: center; text-align: center; } .hero-copy .actions .button span { margin-left: .4rem; flex: none; } }
 @media (max-width: 700px) { section { padding-top: 2rem; } .hero, .contact { padding-top: 2rem; } [id] { scroll-margin-top: 80px; } }
+.ribbon-inner a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; margin-block: -.5rem; text-decoration: underline; text-underline-offset: .3em; }
+.ribbon-inner a:focus-visible { outline: 2px solid var(--brown); outline-offset: 3px; }
+.service-card h3[id] { scroll-margin-top: 140px; }
+@media (max-width: 700px) { .service-card h3[id] { scroll-margin-top: 120px; } }
